@@ -8,7 +8,7 @@ node bot.js
 
 but if the bot crashes it wont come back up
 
-#SO....
+# SO....
 
 This is the script i'm using to deploy the latest stable version its pretty rubbish :D
 but gets the job done.
