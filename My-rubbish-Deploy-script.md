@@ -1,3 +1,15 @@
+You could just pull the latest version.
+and run it.
+```
+git pull origin master
+npm install
+node bot.js
+```
+
+but if the bot crashes it wont come back up
+
+#SO....
+
 This is the script i'm using to deploy the latest stable version its pretty rubbish :D
 but gets the job done.
 https://gist.github.com/zenril/f2ae19f29cd0333f28b05ca520401408
