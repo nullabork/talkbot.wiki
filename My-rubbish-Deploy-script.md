@@ -17,7 +17,8 @@ npm install forever -g
 * You have ffmpeg installed
 
 
-## Setting up
+## Setting up..
+### Getting ready to use the script
 1. Make a talkbot directory somewhere 
 ```
 mkdir ~/talkbot
